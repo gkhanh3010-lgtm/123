@@ -101,3 +101,8 @@ Hàng hóa giản đơn: H-T-H
     - Cạnh tranh tự do: trung gian thanh toán và tín dụng, thúc đẩy sx và lưu thông hàng hóa
 - Vai trò chi phí sx: bù đắp tư bản về gt và hiện vật, đảm bảo đk tái sx
 - Tập trung tư bản: sáp nhập tư bản cá biệt
+- ktct Mác kế thừa từ KTCT tư sản cổ điển anh (adam và david)
+- rút ngắn tgian lđ tất yếu -> tăng nslđ những ngành sx tư liệu shoat cần
+- lợi nhuận bình quân là hình thái chuyển hóa of thặng dư gđ cạnh tranh tự do CNTB
+- nền kt thị trường xhcn, quan hệ phân phối thực hiện cá nhân đầu vào và ra
+- Petty: lđ là cha còn đất là mẹ -> lđ cụ thể
