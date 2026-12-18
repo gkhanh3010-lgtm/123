@@ -1,13 +1,3 @@
-# CHƯƠNG 2
-## SX HÀNG HÓA
-- KN: người sx hàng hóa không sx ra để phục vụ bản thân mà để trao đổi, mua bán
-- Đk ra đời:
-    - phân công lđ xh: ngành nghề khác nhau → 1 người chỉ sx giới hạn sp mà nhu cầu là vô hạn → trao đổi sp vs nhau → điều kiện cần để sxhh ra đời
-    - tách biệt về mặt kinh tế của chủ thể sx: tách biệt về lợi ích
-## HÀNG HÓA
-- 2 thuộc tính: giá trị và giá trị sử dụng
-    - GTSD: công dụng của vật có thể thỏa mãn nhu cầu nào đó của con người
-    - GT: hao phí lao động kết tinh trong sp
 ## LUYỆN ĐỀ
 - Sx tự cung cấp & SX hàng hóa giống nhau: kết hợp 2 yếu tố sức lđ và tư liệu sx
 - Lao động cụ thể tạo ra GTSD of hàng hóa
